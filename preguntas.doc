@@ -1,0 +1,39 @@
+Explorar la estructura del proyecto
+Abrí la carpeta actividad-1-react en Visual Studio Code, recorré los archivos y completá la tabla explicando con tus
+palabras para qué sirve cada uno.
+ARCHIVO O CARPETA
+src/App.jsx
+
+¿PARA QUÉ SIRVE?
+Es el componente raiz de tu aplicacion, todo lo que se vea en pantalla arranca acá o desde componentes que uno defina 
+dentro de ese archivo.
+
+src/main.jsx
+
+¿PARA QUÉ SIRVE?
+Es el punto de entrada real de la app, es el archivo que react ejecuta primero, importa App y usa ReactDOM.createRoot() 
+para "inyectar" ese componente dentro del div id="root" que está en index.html, osea, es el punte entre HTML puro y React.
+
+index.html
+
+¿PARA QUÉ SIRVE?
+Es el unico archivo HTML de todo el proyecto, tiene un <div id="root"></div> vacio porque React va a construir el contenido
+dinámicamente ahí adentro con JavaScript, por eso cuando vemos el codigo fuente se lo ve vacio pero cuando le damos a
+inspeccionar con F12 se lo ve lleno.
+
+src/App.css
+
+¿PARA QUÉ SIRVE?
+Son los estilos que se aplican al componente App
+
+package.json
+
+¿PARA QUÉ SIRVE?
+Vendria a ser la "ficha tecnica" del proyecto: nombre, version, que dependencias necesita y los scripts que podes correr(
+npm run dev, npm run build, etc)
+
+node_modules/
+
+¿PARA QUÉ SIRVE?
+De ahi vive el codigo de todas las librerias que se instaló. Es pesado, se genera con npm install, y por eso nunca se sube a 
+un repositorio.
